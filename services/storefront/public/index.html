@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NileMart</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="logo">🌊 NileMart</a>
+    <form id="search" class="search">
+      <input name="q" type="search" placeholder="Search products…" autocomplete="off">
+    </form>
+    <nav>
+      <a href="#/orders" data-auth>Orders</a>
+      <a href="#/notifications" data-auth>Inbox</a>
+      <a href="#/cart" class="cart-link" data-auth>Cart <span id="cart-count" class="badge">0</span></a>
+      <a href="#/login" data-guest>Sign in</a>
+      <span id="user" data-auth class="muted"></span>
+      <button id="logout" data-auth class="link">Sign out</button>
+    </nav>
+  </header>
+  <div id="env-banner" hidden></div>
+  <main id="view"><p class="muted">Loading…</p></main>
+  <div id="toast" hidden></div>
+  <footer class="footer muted">NileMart demo shop · test card 4242 4242 4242 4242</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
